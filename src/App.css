@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* HEADER */
+.header {
+  height: 56px;
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.title {
+  font-weight: 500;
+}
+
+.renderer-toggles label {
+  margin-left: 12px;
+  font-size: 14px;
+}
+
+/* STREAM */
+.stream-container {
+  flex: 1;
+  padding: 16px;
+}
+
+.stream-header {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.renderer-grid {
+  display: flex;
+  gap: 16px;
+  //height: 50%; /* PF */
+}
+
+/* RENDERER CARD */
+.renderer-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  //width: 50%;
+  //width: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* First renderer (Text) */
+.renderer-card:nth-child(1) {
+  width: 60%;
+}
+
+/* Second renderer (Avatar) */
+.renderer-card:nth-child(2) {
+  width: 40%;
+}
+
+.renderer-header {
+  font-size: 13px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #e0e0e0;
+  color: #444;
+}
+
+.renderer-body {
+  padding: 12px;
+  font-size: 14px;
+  white-space: pre-line;
+  line-height: 1.5;
+}
+
+/* AVATAR */
+.avatar-box {
+  height: 400px; /* PF */
+  background: black;
+  color: white;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-box.speaking {
+  outline: 2px solid #4285f4;
+}
+
+.status {
+  position: absolute;
+  top: 6px;
+  left: 8px;
+  font-size: 12px;
+}
+
+/* INPUT */
+.input-bar {
+  display: flex;
+  border-top: 1px solid #e0e0e0;
+  background: white;
+  padding: 8px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  margin-left: 8px;
+  padding: 8px 12px;
+  background: #4285f4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+/* DEV PANEL */
+.dev-panel {
+  background: #1e1e1e;
+  color: #ddd;
+  padding: 12px;
+  font-size: 12px;
+  max-height: 200px;
+  overflow: auto;
+}
+
+.dev-header {
+  margin-bottom: 6px;
+  color: #aaa;
+}
+
+.cursor {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
