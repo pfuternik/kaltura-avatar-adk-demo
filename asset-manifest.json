@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/kaltura-avatar-adk-demo/static/css/main.8338e126.css",
-    "main.js": "/kaltura-avatar-adk-demo/static/js/main.d791fe64.js",
+    "main.js": "/kaltura-avatar-adk-demo/static/js/main.a2c8cce9.js",
     "static/js/453.95af6610.chunk.js": "/kaltura-avatar-adk-demo/static/js/453.95af6610.chunk.js",
     "index.html": "/kaltura-avatar-adk-demo/index.html",
     "main.8338e126.css.map": "/kaltura-avatar-adk-demo/static/css/main.8338e126.css.map",
-    "main.d791fe64.js.map": "/kaltura-avatar-adk-demo/static/js/main.d791fe64.js.map",
+    "main.a2c8cce9.js.map": "/kaltura-avatar-adk-demo/static/js/main.a2c8cce9.js.map",
     "453.95af6610.chunk.js.map": "/kaltura-avatar-adk-demo/static/js/453.95af6610.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.8338e126.css",
-    "static/js/main.d791fe64.js"
+    "static/js/main.a2c8cce9.js"
   ]
 }
